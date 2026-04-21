@@ -1,0 +1,1 @@
+export { FundIdentityCard } from './FundIdentityCard';

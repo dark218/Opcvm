@@ -1,0 +1,85 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Environment (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+!.env.example
+
+# Build outputs
+.next/
+.next-obfuscated/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing / coverage
+coverage/
+.nyc_output/
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.history/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / keys
+*.pem
+*.key
+*.cert
+
+# Backend — uploaded user content (contient des fichiers sensibles historiques)
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/BD/*
+backend/documents/*
+!backend/documents/.gitkeep
+backend/fichiers/*
+!backend/fichiers/.gitkeep
+
+# Backend — artefacts
+backend/logs.txt
+backend/report.json
+backend/efficient_frontier.png
+
+# Backup / scratch files
+**/Untitled-*.js
+**/Untitled-*.ts
+**/*.bak
+**/* copy.js
+**/* copy.ts
+**/* copy.tsx
+**/* copy */
+**/*.rar
+
+# Frontend — Vercel / Next
+.vercel
+
+# Python artefacts dans backend/src/routes
+**/*.pyc
+**/__pycache__/
+
+# Migrations : on garde le SQL versionné
+!backend/migrations/*.sql

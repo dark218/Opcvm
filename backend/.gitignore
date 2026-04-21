@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Uploads / contenu utilisateur (peut contenir des fichiers sensibles)
+uploads/*
+!uploads/.gitkeep
+documents/*
+!documents/.gitkeep
+fichiers/*
+!fichiers/.gitkeep
+
+# Logs / artefacts
+logs.txt
+*.log
+report.json
+efficient_frontier.png
+
+# Backup / scratch
+Untitled-*.js
+*.bak
+* copy.js
+src/routes/*copy*
+src/models/*copy*
+
+# Python artefacts éventuels
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
